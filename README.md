@@ -1,2 +1,5 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/Qh0zoAkq)
-# ma4615-final-project-quarto
+# MA 615 Final Project
+
+In this repo, a webpage is created describing an analysis done on CRDC data to determine correlations between school staffing and student behavior. The repo contains all of the webpages, including all of the analyses completed to reach those conclusions.
+
+Link: https://sussmanbu.github.io/ma4615-sp25-final-project-team-9/big_picture.html
