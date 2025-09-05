@@ -1,0 +1,38 @@
+---
+title: "About"
+image: images/profile.jpg
+about:
+  template: jolla
+---
+
+
+This comes from the file `about.qmd`.
+
+This is a website for the final project for MA[46]15 Data Science with R by Team 9
+The members of this team are below.
+
+## Nick Petrunich
+
+Nick is a bioinformatics graduate student with a passion for data science
+
+## Louie Belile 
+
+Louie is a Junior studying Data Science with a minor in public policy
+
+## Rashfiqur Rahman
+
+Rashfiqur is a BA/MS Computer Science student with interests in Machine learning and Data Science
+
+## Baijie Li
+
+Baijie is a Junior studying in Data Science major
+
+## Jiayi Zhang
+
+Jiayi is a Junior major in Economic and Mathematic
+
+<!-- Please leave in the information below -->
+
+### About this Template.
+
+This is based off of the standard Quarto website template from RStudio (2023.09.0 Build 463).
